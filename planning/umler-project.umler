@@ -1,18 +1,18 @@
 {
   "format": "umler.project",
   "version": 1,
-  "exportedAt": "2026-12-02T18:58:37.691Z",
+  "exportedAt": "2026-12-02T19:43:55.354Z",
   "activeSceneId": "scene_39f1f841",
   "scenes": [
     {
       "schemaVersion": "umler.scene/1",
       "id": "scene_39f1f841",
-      "revision": 130,
+      "revision": 269,
       "meta": {
         "title": "Entity-Relation diagram",
         "diagramKind": "er",
         "createdAt": "2026-12-02T18:42:54.724Z",
-        "updatedAt": "2026-12-02T18:57:48.480Z",
+        "updatedAt": "2026-12-02T19:43:07.881Z",
         "appVersion": "0.1.0-step1"
       },
       "canvas": {
@@ -134,8 +134,8 @@
           "id": "entity_c835eb3d",
           "name": "Uživatel",
           "frame": {
-            "x": -396,
-            "y": -180,
+            "x": -297,
+            "y": -207,
             "width": 225,
             "height": 90
           },
@@ -203,8 +203,8 @@
           "id": "entity_eb35a782",
           "name": "Měřič",
           "frame": {
-            "x": -36,
-            "y": -45,
+            "x": 0,
+            "y": -13.5,
             "width": 225,
             "height": 153
           },
@@ -278,8 +278,8 @@
           "id": "entity_1ba10825",
           "name": "Měření",
           "frame": {
-            "x": 297,
-            "y": -45,
+            "x": 333,
+            "y": -13.5,
             "width": 225,
             "height": 153
           },
@@ -352,8 +352,8 @@
           "id": "entity_2ec200e6",
           "name": "Byt",
           "frame": {
-            "x": -36,
-            "y": -180,
+            "x": -297,
+            "y": -13.5,
             "width": 225,
             "height": 90
           },
@@ -426,7 +426,7 @@
             "nodeId": "entity_c835eb3d",
             "port": {
               "kind": "perimeter",
-              "side": "east"
+              "side": "south"
             }
           },
           "target": {
@@ -434,7 +434,7 @@
             "nodeId": "entity_2ec200e6",
             "port": {
               "kind": "perimeter",
-              "side": "west"
+              "side": "north"
             }
           },
           "labels": [
@@ -492,7 +492,8 @@
             "avoidObstacles": true,
             "obstaclePadding": 9,
             "stubLength": 9,
-            "waypoints": []
+            "waypoints": [],
+            "preferredPosition": -135
           },
           "markers": {
             "source": {
@@ -643,7 +644,7 @@
             "nodeId": "entity_2ec200e6",
             "port": {
               "kind": "perimeter",
-              "side": "south"
+              "side": "north"
             }
           },
           "target": {
@@ -695,6 +696,115 @@
             "obstaclePadding": 9,
             "stubLength": 9,
             "waypoints": []
+          },
+          "markers": {
+            "source": {
+              "family": "none",
+              "kind": "none"
+            },
+            "target": {
+              "family": "none",
+              "kind": "none"
+            }
+          },
+          "semantic": {
+            "family": "er"
+          },
+          "style": {
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "labelText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 9.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "labelFill": {
+              "color": "#ffffff"
+            },
+            "labelPadding": 2,
+            "labelInset": 18,
+            "arrowScale": 1
+          }
+        },
+        "edge_f9c90577": {
+          "id": "edge_f9c90577",
+          "source": {
+            "target": "node",
+            "nodeId": "entity_c835eb3d",
+            "port": {
+              "kind": "perimeter",
+              "side": "south"
+            }
+          },
+          "target": {
+            "target": "node",
+            "nodeId": "entity_2ec200e6",
+            "port": {
+              "kind": "perimeter",
+              "side": "north"
+            }
+          },
+          "labels": [
+            {
+              "id": "label_3f04fa85",
+              "zone": "source",
+              "text": "1",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "source"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_3d8b504e",
+              "zone": "target",
+              "text": "0..n",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "target"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_93eaa1b4",
+              "zone": "center",
+              "text": "vlastní",
+              "anchor": {
+                "kind": "edgePoint",
+                "t": 0.5
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            }
+          ],
+          "locked": false,
+          "visible": true,
+          "z": 10,
+          "routing": {
+            "mode": "orthogonal",
+            "avoidObstacles": true,
+            "obstaclePadding": 9,
+            "stubLength": 9,
+            "waypoints": [],
+            "preferredPosition": -229.5
           },
           "markers": {
             "source": {
