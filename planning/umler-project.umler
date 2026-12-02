@@ -1,18 +1,18 @@
 {
   "format": "umler.project",
   "version": 1,
-  "exportedAt": "2026-12-02T18:48:48.775Z",
+  "exportedAt": "2026-12-02T18:58:37.691Z",
   "activeSceneId": "scene_39f1f841",
   "scenes": [
     {
       "schemaVersion": "umler.scene/1",
       "id": "scene_39f1f841",
-      "revision": 127,
+      "revision": 130,
       "meta": {
         "title": "Entity-Relation diagram",
         "diagramKind": "er",
         "createdAt": "2026-12-02T18:42:54.724Z",
-        "updatedAt": "2026-12-02T18:48:23.559Z",
+        "updatedAt": "2026-12-02T18:57:48.480Z",
         "appVersion": "0.1.0-step1"
       },
       "canvas": {
@@ -134,7 +134,7 @@
           "id": "entity_c835eb3d",
           "name": "Uživatel",
           "frame": {
-            "x": -441,
+            "x": -396,
             "y": -180,
             "width": 225,
             "height": 90
@@ -281,7 +281,7 @@
             "x": 297,
             "y": -45,
             "width": 225,
-            "height": 216
+            "height": 153
           },
           "z": 2,
           "locked": false,
@@ -330,15 +330,6 @@
               "id": "section_f294f725",
               "role": "attributes",
               "rows": [
-                {
-                  "id": "row_f46b3618",
-                  "kind": "attribute",
-                  "name": "id",
-                  "type": "uuid",
-                  "constraints": [
-                    "PK"
-                  ]
-                },
                 {
                   "id": "row_06ffc26d",
                   "kind": "attribute",
