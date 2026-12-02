@@ -1,0 +1,746 @@
+{
+  "format": "umler.project",
+  "version": 1,
+  "exportedAt": "2026-12-02T18:48:48.775Z",
+  "activeSceneId": "scene_39f1f841",
+  "scenes": [
+    {
+      "schemaVersion": "umler.scene/1",
+      "id": "scene_39f1f841",
+      "revision": 127,
+      "meta": {
+        "title": "Entity-Relation diagram",
+        "diagramKind": "er",
+        "createdAt": "2026-12-02T18:42:54.724Z",
+        "updatedAt": "2026-12-02T18:48:23.559Z",
+        "appVersion": "0.1.0-step1"
+      },
+      "canvas": {
+        "grid": {
+          "size": 9,
+          "visible": true,
+          "majorEvery": 4,
+          "snapNodes": true,
+          "snapPorts": true,
+          "snapWaypoints": true,
+          "snapLabels": false,
+          "labelStep": 1
+        },
+        "background": "#ffffff",
+        "exportPadding": 18,
+        "minZoom": 0.2,
+        "maxZoom": 4,
+        "initialZoom": 1
+      },
+      "layout": {
+        "engine": "manual",
+        "direction": "TB",
+        "spacing": "normal",
+        "rankGap": 90,
+        "nodeGap": 54,
+        "edgeGap": 36,
+        "respectLocks": true,
+        "reduceCrossings": true,
+        "maxIterations": 12
+      },
+      "theme": {
+        "colors": {
+          "ink": "#111111",
+          "muted": "#555555",
+          "canvas": "#ffffff",
+          "grid": "#e8e5df",
+          "gridMajor": "#d7d2c8",
+          "selection": "#2563eb",
+          "port": "#0f766e",
+          "portActive": "#0d9488",
+          "warning": "#b45309"
+        },
+        "table": {
+          "fill": {
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "color": "#111111",
+            "width": 0.75,
+            "pattern": "solid"
+          },
+          "text": {
+            "fontFamily": "Latin Modern Roman",
+            "fontSize": 10.5,
+            "color": "#111111",
+            "weight": 400
+          },
+          "headerFill": {
+            "color": "#f3f1eb"
+          },
+          "headerText": {
+            "fontFamily": "Latin Modern Roman",
+            "fontSize": 11.5,
+            "color": "#111111",
+            "weight": 700
+          },
+          "divider": {
+            "color": "#111111",
+            "width": 0.5,
+            "pattern": "solid"
+          },
+          "cornerRadius": 0,
+          "paddingX": 7,
+          "headerHeight": 29,
+          "rowHeight": 20,
+          "rowPaddingY": 2,
+          "sectionGap": 2
+        },
+        "shape": {
+          "fill": {
+            "color": "#ffffff"
+          },
+          "stroke": {
+            "color": "#111111",
+            "width": 0.75,
+            "pattern": "solid"
+          },
+          "text": {
+            "fontFamily": "Latin Modern Roman",
+            "fontSize": 10.5,
+            "color": "#111111",
+            "weight": 400
+          },
+          "cornerRadius": 0,
+          "padding": 6
+        },
+        "edge": {
+          "stroke": {
+            "color": "#111111",
+            "width": 0.75,
+            "pattern": "solid"
+          },
+          "labelText": {
+            "fontFamily": "Latin Modern Roman",
+            "fontSize": 9.5,
+            "color": "#111111",
+            "weight": 400
+          },
+          "labelFill": {
+            "color": "#ffffff"
+          },
+          "labelPadding": 2,
+          "labelInset": 18,
+          "arrowScale": 1
+        }
+      },
+      "nodes": {
+        "entity_c835eb3d": {
+          "id": "entity_c835eb3d",
+          "name": "Uživatel",
+          "frame": {
+            "x": -441,
+            "y": -180,
+            "width": 225,
+            "height": 90
+          },
+          "z": 2,
+          "locked": false,
+          "visible": true,
+          "style": {
+            "fill": {
+              "color": "#ffffff"
+            },
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "text": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 10.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "headerFill": {
+              "color": "#f3f1eb"
+            },
+            "headerText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 11.5,
+              "color": "#111111",
+              "weight": 700
+            },
+            "divider": {
+              "color": "#111111",
+              "width": 0.5,
+              "pattern": "solid"
+            },
+            "cornerRadius": 0,
+            "paddingX": 7,
+            "headerHeight": 29,
+            "rowHeight": 20,
+            "rowPaddingY": 2,
+            "sectionGap": 2
+          },
+          "kind": "table",
+          "tableKind": "entity",
+          "header": {},
+          "sections": [
+            {
+              "id": "section_2c518295",
+              "role": "attributes",
+              "rows": [
+                {
+                  "id": "row_d0081246",
+                  "kind": "attribute",
+                  "name": "id",
+                  "type": "uuid",
+                  "constraints": [
+                    "PK"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "entity_eb35a782": {
+          "id": "entity_eb35a782",
+          "name": "Měřič",
+          "frame": {
+            "x": -36,
+            "y": -45,
+            "width": 225,
+            "height": 153
+          },
+          "z": 2,
+          "locked": false,
+          "visible": true,
+          "style": {
+            "fill": {
+              "color": "#ffffff"
+            },
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "text": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 10.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "headerFill": {
+              "color": "#f3f1eb"
+            },
+            "headerText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 11.5,
+              "color": "#111111",
+              "weight": 700
+            },
+            "divider": {
+              "color": "#111111",
+              "width": 0.5,
+              "pattern": "solid"
+            },
+            "cornerRadius": 0,
+            "paddingX": 7,
+            "headerHeight": 29,
+            "rowHeight": 20,
+            "rowPaddingY": 2,
+            "sectionGap": 2
+          },
+          "kind": "table",
+          "tableKind": "entity",
+          "header": {},
+          "sections": [
+            {
+              "id": "section_d30b2e5e",
+              "role": "attributes",
+              "rows": [
+                {
+                  "id": "row_63fec1d9",
+                  "kind": "attribute",
+                  "name": "id",
+                  "type": "uuid",
+                  "constraints": [
+                    "PK"
+                  ]
+                },
+                {
+                  "id": "row_a930f4b2",
+                  "kind": "attribute",
+                  "name": "typ",
+                  "constraints": []
+                }
+              ]
+            }
+          ]
+        },
+        "entity_1ba10825": {
+          "id": "entity_1ba10825",
+          "name": "Měření",
+          "frame": {
+            "x": 297,
+            "y": -45,
+            "width": 225,
+            "height": 216
+          },
+          "z": 2,
+          "locked": false,
+          "visible": true,
+          "style": {
+            "fill": {
+              "color": "#ffffff"
+            },
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "text": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 10.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "headerFill": {
+              "color": "#f3f1eb"
+            },
+            "headerText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 11.5,
+              "color": "#111111",
+              "weight": 700
+            },
+            "divider": {
+              "color": "#111111",
+              "width": 0.5,
+              "pattern": "solid"
+            },
+            "cornerRadius": 0,
+            "paddingX": 7,
+            "headerHeight": 29,
+            "rowHeight": 20,
+            "rowPaddingY": 2,
+            "sectionGap": 2
+          },
+          "kind": "table",
+          "tableKind": "entity",
+          "header": {},
+          "sections": [
+            {
+              "id": "section_f294f725",
+              "role": "attributes",
+              "rows": [
+                {
+                  "id": "row_f46b3618",
+                  "kind": "attribute",
+                  "name": "id",
+                  "type": "uuid",
+                  "constraints": [
+                    "PK"
+                  ]
+                },
+                {
+                  "id": "row_06ffc26d",
+                  "kind": "attribute",
+                  "name": "hodnota",
+                  "constraints": []
+                },
+                {
+                  "id": "row_a4a63ecb",
+                  "kind": "attribute",
+                  "name": "čas",
+                  "constraints": [
+                    "FK"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "entity_2ec200e6": {
+          "id": "entity_2ec200e6",
+          "name": "Byt",
+          "frame": {
+            "x": -36,
+            "y": -180,
+            "width": 225,
+            "height": 90
+          },
+          "z": 2,
+          "locked": false,
+          "visible": true,
+          "style": {
+            "fill": {
+              "color": "#ffffff"
+            },
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "text": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 10.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "headerFill": {
+              "color": "#f3f1eb"
+            },
+            "headerText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 11.5,
+              "color": "#111111",
+              "weight": 700
+            },
+            "divider": {
+              "color": "#111111",
+              "width": 0.5,
+              "pattern": "solid"
+            },
+            "cornerRadius": 0,
+            "paddingX": 7,
+            "headerHeight": 29,
+            "rowHeight": 20,
+            "rowPaddingY": 2,
+            "sectionGap": 2
+          },
+          "kind": "table",
+          "tableKind": "entity",
+          "header": {},
+          "sections": [
+            {
+              "id": "section_8f8e6236",
+              "role": "attributes",
+              "rows": [
+                {
+                  "id": "row_81c09a7a",
+                  "kind": "attribute",
+                  "name": "id",
+                  "type": "uuid",
+                  "constraints": [
+                    "PK"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "edges": {
+        "edge_6cc7d290": {
+          "id": "edge_6cc7d290",
+          "source": {
+            "target": "node",
+            "nodeId": "entity_c835eb3d",
+            "port": {
+              "kind": "perimeter",
+              "side": "east"
+            }
+          },
+          "target": {
+            "target": "node",
+            "nodeId": "entity_2ec200e6",
+            "port": {
+              "kind": "perimeter",
+              "side": "west"
+            }
+          },
+          "labels": [
+            {
+              "id": "label_e43d2814",
+              "zone": "source",
+              "text": "0..n",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "source"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_8d49473a",
+              "zone": "target",
+              "text": "0..n",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "target"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_5cf9b164",
+              "zone": "center",
+              "text": "má přístup",
+              "anchor": {
+                "kind": "edgePoint",
+                "t": 0.5
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            }
+          ],
+          "locked": false,
+          "visible": true,
+          "z": 10,
+          "routing": {
+            "mode": "orthogonal",
+            "avoidObstacles": true,
+            "obstaclePadding": 9,
+            "stubLength": 9,
+            "waypoints": []
+          },
+          "markers": {
+            "source": {
+              "family": "none",
+              "kind": "none"
+            },
+            "target": {
+              "family": "none",
+              "kind": "none"
+            }
+          },
+          "semantic": {
+            "family": "er"
+          },
+          "style": {
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "labelText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 9.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "labelFill": {
+              "color": "#ffffff"
+            },
+            "labelPadding": 2,
+            "labelInset": 18,
+            "arrowScale": 1
+          }
+        },
+        "edge_3a2fd35c": {
+          "id": "edge_3a2fd35c",
+          "source": {
+            "target": "node",
+            "nodeId": "entity_eb35a782",
+            "port": {
+              "kind": "perimeter",
+              "side": "east"
+            }
+          },
+          "target": {
+            "target": "node",
+            "nodeId": "entity_1ba10825",
+            "port": {
+              "kind": "perimeter",
+              "side": "west"
+            }
+          },
+          "labels": [
+            {
+              "id": "label_8871dc2b",
+              "zone": "source",
+              "text": "1",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "source"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_75405db2",
+              "zone": "target",
+              "text": "0..n",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "target"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_a7e80c0a",
+              "zone": "center",
+              "text": "<<identif>>",
+              "anchor": {
+                "kind": "edgePoint",
+                "t": 0.5
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            }
+          ],
+          "locked": false,
+          "visible": true,
+          "z": 10,
+          "routing": {
+            "mode": "orthogonal",
+            "avoidObstacles": true,
+            "obstaclePadding": 9,
+            "stubLength": 9,
+            "waypoints": [],
+            "avoidWireOverlap": true
+          },
+          "markers": {
+            "source": {
+              "family": "none",
+              "kind": "none"
+            },
+            "target": {
+              "family": "none",
+              "kind": "none"
+            }
+          },
+          "semantic": {
+            "family": "er"
+          },
+          "style": {
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "labelText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 9.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "labelFill": {
+              "color": "#ffffff"
+            },
+            "labelPadding": 2,
+            "labelInset": 18,
+            "arrowScale": 1
+          }
+        },
+        "edge_0ffdbf7f": {
+          "id": "edge_0ffdbf7f",
+          "source": {
+            "target": "node",
+            "nodeId": "entity_2ec200e6",
+            "port": {
+              "kind": "perimeter",
+              "side": "south"
+            }
+          },
+          "target": {
+            "target": "node",
+            "nodeId": "entity_eb35a782",
+            "port": {
+              "kind": "perimeter",
+              "side": "north"
+            }
+          },
+          "labels": [
+            {
+              "id": "label_03dcd7cf",
+              "zone": "source",
+              "text": "1",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "source"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            },
+            {
+              "id": "label_f0cb15a7",
+              "zone": "target",
+              "text": "0..n",
+              "anchor": {
+                "kind": "endpoint",
+                "end": "target"
+              },
+              "offset": {
+                "x": 0,
+                "y": -12
+              },
+              "locked": false,
+              "visible": true
+            }
+          ],
+          "locked": false,
+          "visible": true,
+          "z": 10,
+          "routing": {
+            "mode": "orthogonal",
+            "avoidObstacles": true,
+            "obstaclePadding": 9,
+            "stubLength": 9,
+            "waypoints": []
+          },
+          "markers": {
+            "source": {
+              "family": "none",
+              "kind": "none"
+            },
+            "target": {
+              "family": "none",
+              "kind": "none"
+            }
+          },
+          "semantic": {
+            "family": "er"
+          },
+          "style": {
+            "stroke": {
+              "color": "#111111",
+              "width": 0.75,
+              "pattern": "solid"
+            },
+            "labelText": {
+              "fontFamily": "Latin Modern Roman",
+              "fontSize": 9.5,
+              "color": "#111111",
+              "weight": 400
+            },
+            "labelFill": {
+              "color": "#ffffff"
+            },
+            "labelPadding": 2,
+            "labelInset": 18,
+            "arrowScale": 1
+          }
+        }
+      },
+      "assets": {}
+    }
+  ],
+  "assets": {}
+}
